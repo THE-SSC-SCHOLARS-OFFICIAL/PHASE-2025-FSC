@@ -1,3 +1,3 @@
-# SSC Phase Hub
-index.html kholen ya GitHub Pages par daalein.
-Rebuild: `python tools/build_data.py <json files>` phir assets/common.js me VERSION badhayein.
+# SSC Selection Post 2025 Hub
+
+Push: `bash push.sh <repo-url>`, then Settings > Pages > main / root.
